@@ -2641,7 +2641,7 @@
     "en": "Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore, never deletes directly)."
    },
    "npm": "@weibaohui/hermes-loop",
-   "stars": 14,
+   "stars": 16,
    "createdAt": "2026-08-31",
    "install": "dsh plugin --profile web add @weibaohui/hermes-loop",
    "added": "2026-09-06"
@@ -4051,7 +4051,7 @@
     "en": "Deterministic data profiling, cleaning, and verification: a ctx.dataQuality capability seam with three model tools and a frozen cross-plugin citation-checking contract — all computation in TypeScript, the model never does the math."
    },
    "npm": "dsh-data-quality",
-   "stars": 55,
+   "stars": 56,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-data-quality",
    "added": "2026-09-13"
@@ -4066,7 +4066,7 @@
     "en": "Deterministic research reports for Chinese public mutual funds: every key number traces back to a hashed source snapshot — gaps declared, never invented; research only, not investment advice."
    },
    "npm": "dsh-fund-research",
-   "stars": 72,
+   "stars": 73,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-fund-research",
    "added": "2026-09-13"
@@ -4081,7 +4081,7 @@
     "en": "Industry and company research domain pack for DeepSeek Harness: chain maps, public-source tracking, company cards, and auditable reports — every number traces to a source, every gap is declared."
    },
    "npm": "dsh-industry-research",
-   "stars": 226,
+   "stars": 227,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-industry-research",
    "added": "2026-09-13"
@@ -4126,7 +4126,7 @@
     "en": "Verifiable research-report engine: every claim is bound to immutable evidence snapshots, verified byte-for-byte, and sealed into a versioned report whose manifest hash can be recomputed."
    },
    "npm": "dsh-research-report",
-   "stars": 220,
+   "stars": 222,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-research-report",
    "added": "2026-09-13"
@@ -4426,7 +4426,7 @@
     "en": "Full DSH configuration backup, restore, export, import, migrate and sync: settings, providers, plugins, MCP servers, skills, agent presets and workspaces in one ZIP, with encrypted backups, Git/WebDAV sync and a configuration marketplace."
    },
    "npm": "dsh-config-manager",
-   "stars": 373,
+   "stars": 399,
    "createdAt": "2026-08-14",
    "install": "dsh plugin --profile web add dsh-config-manager",
    "added": "2026-08-23"
@@ -5791,7 +5791,7 @@
     "en": "Multi-channel decision and remote-control bridge: pushes DSH approval and question cards to IM channels (WeChat iLink, Telegram, Feishu) and answers them from chat, with a session console, per-channel security, and an open push service."
    },
    "npm": "dsh-reach",
-   "stars": 5,
+   "stars": 6,
    "createdAt": "2026-09-03",
    "install": "dsh plugin --profile web add dsh-reach",
    "added": "2026-09-13"
@@ -5986,7 +5986,7 @@
     "en": "Automatic model-tier routing for DeepSeek Harness: one user instruction enters, one tier decision comes out — complex intent is planned on the strong tier and implemented on the cheap tier, with a deterministic guard and a TTL escalation fallback."
    },
    "npm": "dsh-autotier",
-   "stars": 4,
+   "stars": 5,
    "createdAt": "2026-09-09",
    "install": "dsh plugin --profile web add dsh-autotier",
    "added": "2026-09-13"
@@ -6826,7 +6826,7 @@
     "en": "Read-only MCP server exposing the dsh-plugin-certification registry: certification grades, snapshot dates, and five-dimension evidence for DeepSeek Harness plugins, over stdio with zero runtime dependencies."
    },
    "npm": "@perrylink/dsh-cert-mcp",
-   "stars": 2,
+   "stars": 3,
    "createdAt": "2026-09-03",
    "install": "dsh plugin --profile web add @perrylink/dsh-cert-mcp",
    "added": "2026-09-13"
