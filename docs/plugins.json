@@ -946,7 +946,7 @@
     "en": "Voice-first conversation loop: a composer microphone (browser/local speech recognition), a speak tool for spoken replies, event announcements, and barge-in."
    },
    "npm": "dsh-talk",
-   "stars": 23,
+   "stars": 22,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-talk",
    "added": "2026-08-19"
@@ -1591,7 +1591,7 @@
     "en": "Claude Code /rewind for DSH: git-first workspace snapshots plus per-turn session forks, with one-click restore via /checkpoint and /rewind."
    },
    "npm": "dsh-checkpoint-rewind",
-   "stars": 34,
+   "stars": 35,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-checkpoint-rewind",
    "added": "2026-08-19"
@@ -1606,7 +1606,7 @@
     "en": "Four-source migration wizard: move sessions, memory, skills, and slash commands from Claude Code, Codex, OpenCode, and Hermes into DSH and keep working."
    },
    "npm": "dsh-claude-move",
-   "stars": 36,
+   "stars": 37,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-claude-move",
    "added": "2026-08-19"
@@ -1621,7 +1621,7 @@
     "en": "Cross-device session sync: a dedicated git mirror with append-only three-way merging (keep-both + fork conflict resolution), a /sync command, and automatic push/pull."
    },
    "npm": "dsh-session-sync",
-   "stars": 43,
+   "stars": 49,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-session-sync",
    "added": "2026-08-19"
@@ -2011,7 +2011,7 @@
     "en": "In-window in-place rewind (Claude Code /rewind semantics): a ↶ button beside each user message truncates the model context back to any message, with optional Claude Code-style file rollback (disk-persisted before backups)."
    },
    "npm": "dsh-rewind-plugin",
-   "stars": 302,
+   "stars": 318,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-rewind-plugin",
    "added": "2026-08-26"
@@ -2446,7 +2446,7 @@
     "en": "Local document knowledge base: hybrid semantic + keyword retrieval, diversity reranking, citation-aware injection, SQLite index, zero model downloads."
    },
    "npm": "dsh-library",
-   "stars": 33,
+   "stars": 34,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-library",
    "added": "2026-08-19"
@@ -2461,7 +2461,7 @@
     "en": "PII redaction middleware: names, phone numbers, ID cards, and bank cards are anonymized to placeholders before reaching the model and restored at the display layer; plaintext is never logged."
    },
    "npm": "dsh-mask",
-   "stars": 20,
+   "stars": 21,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-mask",
    "added": "2026-08-19"
@@ -2491,7 +2491,7 @@
     "en": "Declarative allow/deny/ask permission rules plus Codex-style per-process network policy (with a built-in local HTTP/CONNECT proxy), full audit logging and hot rule reload."
    },
    "npm": "dsh-permission-rules",
-   "stars": 142,
+   "stars": 144,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-permission-rules",
    "added": "2026-08-19"
@@ -2926,7 +2926,7 @@
     "en": "Give DeepSeek Harness a real office environment. Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration."
    },
    "npm": "dsh-univer-office",
-   "stars": 758,
+   "stars": 770,
    "createdAt": "2026-08-15",
    "install": "dsh plugin --profile web add dsh-univer-office",
    "added": "2026-08-19"
@@ -4111,7 +4111,7 @@
     "en": "A plugin-development knowledge base packaged as on-demand agent skills: official constraints, task workflows, API references, and community gotchas."
    },
    "npm": "dsh-plugin-guide",
-   "stars": 72,
+   "stars": 74,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-plugin-guide",
    "added": "2026-08-19"
@@ -4861,7 +4861,7 @@
     "en": "88 Agent Skills for research, social intelligence, marketing, and business workflows, mounted through a native DSH bundle with optional project-scoped installation of multi-source-search."
    },
    "npm": null,
-   "stars": 212,
+   "stars": 213,
    "createdAt": "2026-07-29",
    "install": "dsh plugin --profile web add github:sandbaseai/sandbase-skills",
    "added": "2026-08-19"
@@ -5251,7 +5251,7 @@
     "en": "Production-grade GitHub CI integration: a composite action, a polling PR review bot (idempotent inline comments), and a status-check gate; all writes pass through approval."
    },
    "npm": "@perrylink/dsh-github",
-   "stars": 34,
+   "stars": 35,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add @perrylink/dsh-github",
    "added": "2026-08-19"
@@ -5776,7 +5776,7 @@
     "en": "OpenTelemetry and Langfuse observability export: turn/step/tool/LLM spans plus token and cost metrics, with sanitized collection and offline buffering with retry."
    },
    "npm": "dsh-observe",
-   "stars": 18,
+   "stars": 19,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-observe",
    "added": "2026-08-19"
@@ -6301,7 +6301,7 @@
     "en": "Self-healing DSH ops toolbox: official daily-snapshot A/B slot rotation (acceptance-gated atomic switch, one-click rollback), a 10s watchdog that auto-relaunches the web and resumes interrupted turns, and an out-of-band dsh-doctor (diagnosis → repair → relaunch) when web and agent are both down."
    },
    "npm": null,
-   "stars": 17,
+   "stars": 16,
    "createdAt": "2026-08-11",
    "install": "dsh plugin --profile web add github:fakechris/dsh-harness-ops",
    "added": "2026-08-19"
