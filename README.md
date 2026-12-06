@@ -39,13 +39,25 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [插件](#插件)
   - [🎨 UI 增强](#-ui-增强)
   - [🎭 主题与外观](#-主题与外观)
-- [daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) — Obsidian Prism 的 DeepSeek Harness 原生主题适配版，包含动画地平线、上下文水瓶和可配置的外观选项。
+  - [💬 会话与消息](#-会话与消息)
+  - [🧠 记忆](#-记忆)
+  - [🛠️ 工具与能力](#-工具与能力)
+  - [🧩 技能包](#-技能包)
+  - [🔁 工作流与自动化](#-工作流与自动化)
+  - [🔔 通知与集成](#-通知与集成)
+  - [🔌 模型与账号接入](#-模型与账号接入)
+  - [🧑‍💻 开发与运行时](#-开发与运行时)
+  - [🎮 娱乐](#-娱乐)
 - [Ln1m/dsh-chrome-suite](https://github.com/Ln1m/dsh-chrome-suite) — 窗口边框家族：两击确认重启、两击确认归档，以及显示余额与本会话消耗的钱包面板。
-- [Ln1m/dsh-input-suite](https://github.com/Ln1m/dsh-input-suite) — 输入区家族：技能档——切档即换本会话注入的技能清单。
-- [Ln1m/dsh-pane-suite](https://github.com/Ln1m/dsh-pane-suite) — 右栏家族：文档查看器（Office/网页/图片/文本）与由原生 WebView2 控件承载的内嵌浏览器。
-- [Ln1m/dsh-side-suite](https://github.com/Ln1m/dsh-side-suite) — 左栏家族：文件树、打开本机文件、工具 Tab、局域网服务卡片与长期任务管理。
-- [Ln1m/dsh-tool-suite](https://github.com/Ln1m/dsh-tool-suite) — 工具家族：移动端访问反代、文献检索（OpenAlex 与 arXiv）、全机文件搜索，以及投影进 systemPrompt 的热记忆。
 - [Ln1m/dsh-vk-suite](https://github.com/Ln1m/dsh-vk-suite) — 三栏布局骨架：槽位契约 + 布局外壳，其余家族都装在它上面。
+- [Ln1m/dsh-side-suite](https://github.com/Ln1m/dsh-side-suite) — 左栏家族：文件树、打开本机文件、工具 Tab、局域网服务卡片与长期任务管理。
+- [Ln1m/dsh-pane-suite](https://github.com/Ln1m/dsh-pane-suite) — 右栏家族：文档查看器（Office/网页/图片/文本）与由原生 WebView2 控件承载的内嵌浏览器。
+- [Ln1m/dsh-input-suite](https://github.com/Ln1m/dsh-input-suite) — 输入区家族：技能档——切档即换本会话注入的技能清单。
+- [Ln1m/dsh-tool-suite](https://github.com/Ln1m/dsh-tool-suite) — 工具家族：移动端访问反代、文献检索（OpenAlex 与 arXiv）、全机文件搜索，以及投影进 systemPrompt 的热记忆。
+- [相关](#相关)
+- [贡献](#贡献)
+- [徽章](#徽章)
+- [免责声明](#免责声明)
 
 ## 插件
 
@@ -148,6 +160,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 ### 🎭 主题与外观
 - [BeiZi6/dsh-theme-plugin](https://github.com/BeiZi6/dsh-theme-plugin) — DSH Web GUI 主题工作室：5 套内置预设 + 完全可自定义的浅/深配色（强调色、背景、前景、UI 与代码字体、半透明侧栏、对比度），即时热切换并持久化到 localStorage。
 - [Braidy-Wu/dsh-conversation-minimap](https://github.com/Braidy-Wu/dsh-conversation-minimap) — DSH Web GUI 对话迷你地图（复刻 ChatGPT 桌面端）：每轮 Prompt 一个等距胶囊锚点，鱼眼钟形悬停放大 + 完整 Prompt 预览，顶部/底部渐隐，蓝色高亮跟随当前 Prompt，点击跳转对应消息，自动拉取完整历史。
+- [daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) — Obsidian Prism 的 DeepSeek Harness 原生主题适配版，包含动画地平线、上下文水瓶和可配置的外观选项。
 - [ink5897/dsh-theme-kit](https://github.com/ink5897/dsh-theme-kit) — 32 款预设主题（莫兰迪 / 马卡龙 / 中国传统色）、动态与静态壁纸、纸纹纹理、分区透明度与文字深浅，附按键桌宠。
 - [dsh-custom-theme-import](https://github.com/Juryorca/dsh-custom-theme-import) — DSH Web 自定义主题导入插件：支持本地路径/GitHub 集合一键导入、主题预览与实时刷新、托管主题库；格式轻量，作者可直接改 CSS/DOM 文件热加载，适合个人主题开发与分享。
 - [KinGao294/dsh-skin](https://github.com/KinGao294/dsh-skin) — Codex 风格皮肤切换器 + 自定义壁纸层，可调透明度与模糊。
