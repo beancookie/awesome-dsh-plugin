@@ -3646,7 +3646,7 @@
     "en": "Read-only trading research workbench: a typed market-data seam (bring your own data source), multi-timeframe indicator regime snapshots, interactive candlestick cards in the dsh web UI (AI annotations require cited sources verified against real candle ranges), and a structurally order-blocking risk-guard."
    },
    "npm": null,
-   "stars": 44,
+   "stars": 45,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add github:maddogfinance/dsh-trading",
    "added": "2026-08-19"
@@ -4186,7 +4186,7 @@
     "en": "In-conversation read-aloud with Doubao-quality voices: every AI reply gets a 🔊 tap-to-read / auto-read toggle (off by default, state persisted), with voices synthesized by the local Omi engine (Doubao seed-tts); BYOK — keys stay in your local Keychain, the plugin stores none."
    },
    "npm": "dsh-omi-voice",
-   "stars": 75,
+   "stars": 76,
    "createdAt": "2026-08-18",
    "install": "dsh plugin --profile web add dsh-omi-voice",
    "added": "2026-08-18"
@@ -4891,7 +4891,7 @@
     "en": "Skill lifecycle manager for DSH: list / edit / import / enable / disable skills under a global-workspace-session three-layer model, with unified settings & conversation UI, cross-layer search and pagination."
    },
    "npm": "@yanglaofish/dsh-skill-manager",
-   "stars": 4,
+   "stars": 5,
    "createdAt": "2026-08-18",
    "install": "dsh plugin --profile web add @yanglaofish/dsh-skill-manager",
    "added": "2026-08-18"
@@ -5956,7 +5956,7 @@
     "en": "Runs the logged-in Claude Code CLI as an LLM provider for dsh: live model list, per-session resume, approval relay, images, a memory/rewind/changes panel, and workspaces on remote SSH boxes."
    },
    "npm": "dsh-oh-my-claude",
-   "stars": 55,
+   "stars": 59,
    "createdAt": "2026-09-11",
    "install": "dsh plugin --profile web add dsh-oh-my-claude",
    "added": "2026-09-22"
@@ -7381,7 +7381,7 @@
     "en": "AI piano performance: ask the agent to play a piece on a Canvas2D grand piano with real Salamander Grand samples and a playable 88-key keyboard."
    },
    "npm": "dsh-pianist",
-   "stars": 1,
+   "stars": 2,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-pianist",
    "added": "2026-08-25"
