@@ -1621,7 +1621,7 @@
     "en": "Cross-device session sync: a dedicated git mirror with append-only three-way merging (keep-both + fork conflict resolution), a /sync command, and automatic push/pull."
    },
    "npm": "dsh-session-sync",
-   "stars": 49,
+   "stars": 51,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-session-sync",
    "added": "2026-08-19"
@@ -2011,7 +2011,7 @@
     "en": "In-window in-place rewind (Claude Code /rewind semantics): a ↶ button beside each user message truncates the model context back to any message, with optional Claude Code-style file rollback (disk-persisted before backups)."
    },
    "npm": "dsh-rewind-plugin",
-   "stars": 318,
+   "stars": 329,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-rewind-plugin",
    "added": "2026-08-26"
@@ -2371,7 +2371,7 @@
     "en": "Second-model auto-review on the approval chain: a read-only reviewer subagent returns structured allow/deny verdicts with reasons, fail-closed by default."
    },
    "npm": "dsh-auto-review",
-   "stars": 255,
+   "stars": 257,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-auto-review",
    "added": "2026-08-19"
@@ -2401,7 +2401,7 @@
     "en": "Cross-platform native desktop control (Windows-first): screenshots, screen reading, click, input, scroll, keys, and app launching — every mutating action goes through an approval gate."
    },
    "npm": "dsh-click",
-   "stars": 28,
+   "stars": 29,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-click",
    "added": "2026-08-19"
@@ -2416,7 +2416,7 @@
     "en": "Prompt-injection, jailbreak, and secret-leak detection: an Aho-Corasick engine interposes allow/ask/block at three seams — user messages, tool arguments, and tool results."
    },
    "npm": "dsh-defend",
-   "stars": 31,
+   "stars": 32,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-defend",
    "added": "2026-08-19"
@@ -2446,7 +2446,7 @@
     "en": "Local document knowledge base: hybrid semantic + keyword retrieval, diversity reranking, citation-aware injection, SQLite index, zero model downloads."
    },
    "npm": "dsh-library",
-   "stars": 34,
+   "stars": 36,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-library",
    "added": "2026-08-19"
@@ -2491,7 +2491,7 @@
     "en": "Declarative allow/deny/ask permission rules plus Codex-style per-process network policy (with a built-in local HTTP/CONNECT proxy), full audit logging and hot rule reload."
    },
    "npm": "dsh-permission-rules",
-   "stars": 144,
+   "stars": 146,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-permission-rules",
    "added": "2026-08-19"
@@ -2926,7 +2926,7 @@
     "en": "Give DeepSeek Harness a real office environment. Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration."
    },
    "npm": "dsh-univer-office",
-   "stars": 770,
+   "stars": 798,
    "createdAt": "2026-08-15",
    "install": "dsh plugin --profile web add dsh-univer-office",
    "added": "2026-08-19"
@@ -4036,7 +4036,7 @@
     "en": "Resumable background subagents plus persistent multi-agent team rooms: a message bus, shared task boards, and approval-gated handoffs that survive restarts."
    },
    "npm": "dsh-background-agents",
-   "stars": 20,
+   "stars": 19,
    "createdAt": "2026-08-14",
    "install": "dsh plugin --profile web add dsh-background-agents",
    "added": "2026-08-19"
@@ -4111,7 +4111,7 @@
     "en": "A plugin-development knowledge base packaged as on-demand agent skills: official constraints, task workflows, API references, and community gotchas."
    },
    "npm": "dsh-plugin-guide",
-   "stars": 74,
+   "stars": 75,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-plugin-guide",
    "added": "2026-08-19"
@@ -5776,7 +5776,7 @@
     "en": "OpenTelemetry and Langfuse observability export: turn/step/tool/LLM spans plus token and cost metrics, with sanitized collection and offline buffering with retry."
    },
    "npm": "dsh-observe",
-   "stars": 19,
+   "stars": 21,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-observe",
    "added": "2026-08-19"
