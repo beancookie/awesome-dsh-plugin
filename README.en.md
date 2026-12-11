@@ -157,7 +157,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [zhu1090093659/dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) - Plugin and skin collection for the DSH Web UI: task board, Git graph, right-side panel, remote mobile UI, pet, live token stats, and a skin center.
 - [ZSeven-W/dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) - OpenPencil design preview and editing plugin.
 
-- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) - Whale-themed local achievement plugin: normal Harness use earns 67 stamped badges across 7 series, completes 9 voyage chapters holding 36 ocean collectibles, unlocks a configurable ASCII aquarium, and exports a five-badge voyage card as PNG or offline HTML; records stay local with no model calls or chat uploads.
+- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) - Whale Trail v3.0.0 turns everyday Harness use into 91 local badges and 160 marine collectibles, with fish earning coins for 68 shop items including 2027 seasonal decorations.
 
 ### Themes & Appearance
 - [BeiZi6/dsh-theme-plugin](https://github.com/BeiZi6/dsh-theme-plugin) - Theme studio for the DSH Web GUI: five built-in presets plus fully customizable light/dark palettes (accent, background, foreground, UI and code fonts, translucent sidebar, contrast), hot-swapped instantly and persisted in localStorage.

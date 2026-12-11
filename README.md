@@ -157,7 +157,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [zhu1090093659/dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) — DSH Web UI 插件与皮肤合集：任务看板、git 图、右侧面板、远程移动端 UI、桌宠、实时 token 统计与皮肤中心。
 - [ZSeven-W/dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) — OpenPencil 设计预览与编辑插件。
 
-- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — 小鲸鱼主题的本地成就插件：正常使用 Harness 自动点亮 7 系列 67 枚印章徽章、推进 9 段航程收集 36 件海洋收藏，解锁可配置 ASCII 水族馆，并把五枚徽章导出为 PNG 航海名片或离线 HTML；数据留在本地，不新增模型调用、不上传聊天内容。
+- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — 鲸迹 v3.0.0：使用 Harness 自动点亮 91 枚徽章、解锁 160 种水族生物，让鱼缸赚取金币兑换 68 件缸景商品，含 2027 年限定装饰。
 
 ### 🎭 主题与外观
 - [BeiZi6/dsh-theme-plugin](https://github.com/BeiZi6/dsh-theme-plugin) — DSH Web GUI 主题工作室：5 套内置预设 + 完全可自定义的浅/深配色（强调色、背景、前景、UI 与代码字体、半透明侧栏、对比度），即时热切换并持久化到 localStorage。
