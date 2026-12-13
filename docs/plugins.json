@@ -2971,7 +2971,7 @@
     "en": "Labnana image generation for DeepSeek Harness: text-to-image / image-to-image / precise editing, with credits estimation and web settings UI."
    },
    "npm": "dsh-labnana",
-   "stars": 2,
+   "stars": 3,
    "createdAt": "2026-08-22",
    "install": "dsh plugin --profile web add dsh-labnana",
    "added": "2026-08-23"
@@ -4066,7 +4066,7 @@
     "en": "Deterministic research reports for Chinese public mutual funds: every key number traces back to a hashed source snapshot — gaps declared, never invented; research only, not investment advice."
    },
    "npm": "dsh-fund-research",
-   "stars": 73,
+   "stars": 72,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-fund-research",
    "added": "2026-09-13"
@@ -4081,7 +4081,7 @@
     "en": "Industry and company research domain pack for DeepSeek Harness: chain maps, public-source tracking, company cards, and auditable reports — every number traces to a source, every gap is declared."
    },
    "npm": "dsh-industry-research",
-   "stars": 228,
+   "stars": 230,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-industry-research",
    "added": "2026-09-13"
@@ -4426,7 +4426,7 @@
     "en": "Full DSH configuration backup, restore, export, import, migrate and sync: settings, providers, plugins, MCP servers, skills, agent presets and workspaces in one ZIP, with encrypted backups, Git/WebDAV sync and a configuration marketplace."
    },
    "npm": "dsh-config-manager",
-   "stars": 425,
+   "stars": 437,
    "createdAt": "2026-08-14",
    "install": "dsh plugin --profile web add dsh-config-manager",
    "added": "2026-08-23"
