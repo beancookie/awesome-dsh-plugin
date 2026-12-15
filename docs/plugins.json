@@ -2,8 +2,8 @@
  "name": "awesome-dsh-plugin",
  "url": "https://beancookie.github.io/awesome-dsh-plugin",
  "source": "https://github.com/beancookie/awesome-dsh-plugin",
- "updated": "2026-10-10",
- "count": 504,
+ "updated": "2026-12-15",
+ "count": 506,
  "categories": {
   "ui": {
    "zh": "UI 增强",
@@ -4250,6 +4250,36 @@
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add @sanqi-normal/dsh-webui-market-plugin",
    "added": "2026-08-14"
+  },
+  {
+   "name": "SimpleDSHPlugins#MyCreatorPlugin",
+   "owner": "SimpleAI2026",
+   "url": "https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin",
+   "category": "tools",
+   "description": {
+    "zh": "DeepSeek Harness 创作工作台，覆盖图片、视频、灵感、游戏和小说模式。",
+    "en": "Creator workbench for DeepSeek Harness covering image, video, inspiration, game, and novel modes."
+   },
+   "npm": null,
+   "stars": null,
+   "createdAt": null,
+   "install": "dsh plugin --profile web add github:SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "SimpleDSHPlugins#Star500Plugin",
+   "owner": "SimpleAI2026",
+   "url": "https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin",
+   "category": "tools",
+   "description": {
+    "zh": "精选插件面板，列出 GitHub Stars 大于 500 的 DeepSeek Harness 插件。",
+    "en": "Curated plugin panel that lists DeepSeek Harness plugins with more than 500 GitHub stars."
+   },
+   "npm": null,
+   "stars": null,
+   "createdAt": null,
+   "install": "dsh plugin --profile web add github:SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin",
+   "added": "2026-12-15"
   },
   {
    "name": "dsh-edit-approval",
