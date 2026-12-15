@@ -4,7 +4,21 @@
   <id>https://beancookie.github.io/awesome-dsh-plugin/</id>
   <link href="https://beancookie.github.io/awesome-dsh-plugin/"/>
   <link rel="self" href="https://beancookie.github.io/awesome-dsh-plugin/feed.xml"/>
-  <updated>2026-10-10T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <entry>
+    <title>SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin</title>
+    <id>https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin</id>
+    <link href="https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>DeepSeek Harness 创作工作台，覆盖图片、视频、灵感、游戏和小说模式。</summary>
+  </entry>
+  <entry>
+    <title>SimpleAI2026/SimpleDSHPlugins#Star500Plugin</title>
+    <id>https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin</id>
+    <link href="https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>精选插件面板，列出 GitHub Stars 大于 500 的 DeepSeek Harness 插件。</summary>
+  </entry>
   <entry>
     <title>Han-1413141/dsh-ui-hub</title>
     <id>https://github.com/Han-1413141/dsh-ui-hub</id>
@@ -200,19 +214,5 @@
     <link href="https://github.com/BOWLUNA/dsh-custom-mode"/>
     <updated>2026-09-21T00:00:00Z</updated>
     <summary>在设置页管理 dsh 模式：选基础组成、逐行开关插件、编辑系统提示词（下一步模型调用即生效），可并存多个助手。</summary>
-  </entry>
-  <entry>
-    <title>PerryLink/dsh-plugin-upgrade</title>
-    <id>https://github.com/PerryLink/dsh-plugin-upgrade</id>
-    <link href="https://github.com/PerryLink/dsh-plugin-upgrade"/>
-    <updated>2026-09-20T00:00:00Z</updated>
-    <summary>走廊索引式插件升级技能：读取目标仓库声明的 peer band，路由到匹配的闭合走廊卡，再用零依赖 seam 扫描器核查；以随包技能与 npx CLI 交付。</summary>
-  </entry>
-  <entry>
-    <title>weibaohui/dsh-kb</title>
-    <id>https://github.com/weibaohui/dsh-kb</id>
-    <link href="https://github.com/weibaohui/dsh-kb"/>
-    <updated>2026-09-14T00:00:00Z</updated>
-    <summary>团队知识库：离线知识共享（FDE 盒子场景），浏览/全文检索/加工入口；raw 入料自动入队、bot 会话串行蒸馏成文（Karpathy LLM Wiki 模式：raw 不可变 / 两步加工 / log 流水 / 月度 lint）。</summary>
   </entry>
 </feed>

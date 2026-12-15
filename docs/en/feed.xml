@@ -4,7 +4,21 @@
   <id>https://beancookie.github.io/awesome-dsh-plugin/en/</id>
   <link href="https://beancookie.github.io/awesome-dsh-plugin/en/"/>
   <link rel="self" href="https://beancookie.github.io/awesome-dsh-plugin/en/feed.xml"/>
-  <updated>2026-10-10T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <entry>
+    <title>SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin</title>
+    <id>https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin</id>
+    <link href="https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Creator workbench for DeepSeek Harness covering image, video, inspiration, game, and novel modes.</summary>
+  </entry>
+  <entry>
+    <title>SimpleAI2026/SimpleDSHPlugins#Star500Plugin</title>
+    <id>https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin</id>
+    <link href="https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Curated plugin panel that lists DeepSeek Harness plugins with more than 500 GitHub stars.</summary>
+  </entry>
   <entry>
     <title>Han-1413141/dsh-ui-hub</title>
     <id>https://github.com/Han-1413141/dsh-ui-hub</id>
@@ -200,19 +214,5 @@
     <link href="https://github.com/BOWLUNA/dsh-custom-mode"/>
     <updated>2026-09-21T00:00:00Z</updated>
     <summary>Manage dsh agent modes from the settings page: choose a base composition, toggle plugin rows, and edit the system prompt (takes effect on the next model step).</summary>
-  </entry>
-  <entry>
-    <title>PerryLink/dsh-plugin-upgrade</title>
-    <id>https://github.com/PerryLink/dsh-plugin-upgrade</id>
-    <link href="https://github.com/PerryLink/dsh-plugin-upgrade"/>
-    <updated>2026-09-20T00:00:00Z</updated>
-    <summary>One package, one corridor index: it reads the target repository peer band, routes to the matching closed upgrade corridor card, and runs a zero-dependency seam scanner, shipped as a bundle skill and an npx CLI.</summary>
-  </entry>
-  <entry>
-    <title>weibaohui/dsh-kb</title>
-    <id>https://github.com/weibaohui/dsh-kb</id>
-    <link href="https://github.com/weibaohui/dsh-kb"/>
-    <updated>2026-09-14T00:00:00Z</updated>
-    <summary>Team knowledge base for offline knowledge sharing (FDE box scenario): browse, full-text search and refinement entry points; raw material is queued automatically and distilled into wiki pages by a serial bot session (Karpathy LLM Wiki pattern: immutable raw, two-step refinement, log stream, monthly lint).</summary>
   </entry>
 </feed>
