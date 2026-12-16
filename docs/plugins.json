@@ -1591,7 +1591,7 @@
     "en": "Claude Code /rewind for DSH: git-first workspace snapshots plus per-turn session forks, with one-click restore via /checkpoint and /rewind."
    },
    "npm": "dsh-checkpoint-rewind",
-   "stars": 35,
+   "stars": 34,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-checkpoint-rewind",
    "added": "2026-08-19"
@@ -2011,7 +2011,7 @@
     "en": "In-window in-place rewind (Claude Code /rewind semantics): a ↶ button beside each user message truncates the model context back to any message, with optional Claude Code-style file rollback (disk-persisted before backups)."
    },
    "npm": "dsh-rewind-plugin",
-   "stars": 329,
+   "stars": 345,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-rewind-plugin",
    "added": "2026-08-26"
@@ -2371,7 +2371,7 @@
     "en": "Second-model auto-review on the approval chain: a read-only reviewer subagent returns structured allow/deny verdicts with reasons, fail-closed by default."
    },
    "npm": "dsh-auto-review",
-   "stars": 257,
+   "stars": 262,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-auto-review",
    "added": "2026-08-19"
@@ -2416,7 +2416,7 @@
     "en": "Prompt-injection, jailbreak, and secret-leak detection: an Aho-Corasick engine interposes allow/ask/block at three seams — user messages, tool arguments, and tool results."
    },
    "npm": "dsh-defend",
-   "stars": 32,
+   "stars": 34,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-defend",
    "added": "2026-08-19"
@@ -2446,7 +2446,7 @@
     "en": "Local document knowledge base: hybrid semantic + keyword retrieval, diversity reranking, citation-aware injection, SQLite index, zero model downloads."
    },
    "npm": "dsh-library",
-   "stars": 36,
+   "stars": 35,
    "createdAt": "2026-08-16",
    "install": "dsh plugin --profile web add dsh-library",
    "added": "2026-08-19"
@@ -2491,7 +2491,7 @@
     "en": "Declarative allow/deny/ask permission rules plus Codex-style per-process network policy (with a built-in local HTTP/CONNECT proxy), full audit logging and hot rule reload."
    },
    "npm": "dsh-permission-rules",
-   "stars": 146,
+   "stars": 137,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-permission-rules",
    "added": "2026-08-19"
@@ -2926,7 +2926,7 @@
     "en": "Give DeepSeek Harness a real office environment. Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration."
    },
    "npm": "dsh-univer-office",
-   "stars": 798,
+   "stars": 805,
    "createdAt": "2026-08-15",
    "install": "dsh plugin --profile web add dsh-univer-office",
    "added": "2026-08-19"
@@ -5266,7 +5266,7 @@
     "en": "Local Ollama model integration: discover/pull/remove/inspect, route by task type or keyword with automatic cloud fallback, and a /ollama overview."
    },
    "npm": "dsh-local-ai",
-   "stars": 28,
+   "stars": 29,
    "createdAt": "2026-08-17",
    "install": "dsh plugin --profile web add dsh-local-ai",
    "added": "2026-08-19"
@@ -5761,7 +5761,7 @@
     "en": "LSP action surface: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename, all driven by real language servers."
    },
    "npm": "dsh-lsp-actions",
-   "stars": 43,
+   "stars": 44,
    "createdAt": "2026-08-13",
    "install": "dsh plugin --profile web add dsh-lsp-actions",
    "added": "2026-08-19"
