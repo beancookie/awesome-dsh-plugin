@@ -410,6 +410,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [huchunlinnk/deepseek-desk-rsi](https://github.com/huchunlinnk/deepseek-desk-rsi) — 递归自我改进引擎（Recursive Self-Improvement）：有界的 perceive→integrate→verify→parity→repair→propose 循环 + 128 个插件的 1:1 对等门禁——DSH 维护 DSH。
 - [icetomoyo/dsh_workflow](https://github.com/icetomoyo/dsh_workflow) — 把 UltraCode 式多 Agent 调度带给 DSH：可生成、可保存、可治理、可观察、可恢复的 Workflow 层。
 - [Jesse-njx/dsh-routines](https://github.com/Jesse-njx/dsh-routines) — 定时 Agent：按 cron 计划运行 prompt，把摘要送到你已有的地方，内置重叠/漏跑/超时安全策略。
+- [JfanLiu/dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode) — DeepSeek Harness 0.3 多执行者编排模式：编排者默认只读门控、最多 12 名持久命名执行者绑定独立模型并发协作、事件驱动非阻塞交付、执行者看板/时间线/独立私聊，以及 Freehand 式工作集上下文管理（npm：`dsh-orch-mode`，另附可选 Antigravity ACP 适配器）。
 - [file-planning](https://github.com/JohnXu22786/file-planning) — trailmap：磁盘持久化执行规划——里程碑状态机、依赖标注、审计事件与复盘纪要。
 - [dsh-product-subagent-console](https://github.com/Jokasa7/dsh-product-subagent-console) — DSH 对话级多 Agent 工作台：可编辑任务方案、真实子会话树、计划与实际运行对照，以及基于证据的恢复预览。
 - [Letter2025/dsh-approval-llm](https://github.com/Letter2025/dsh-approval-llm) — 基于模型的权限审批：由独立审查模型自动应答 approval 权限请求。
