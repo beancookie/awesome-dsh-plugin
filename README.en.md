@@ -79,6 +79,11 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - Claude Code-style full-screen terminal UI: pixel-whale header, live status line, and streaming thought expansion.
 - [ccq1/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) - Side panel with file browser, terminal, and Git review for quick file previews.
 - [daetz-coder/dsh-multi-chat](https://github.com/daetz-coder/dsh-multi-chat) - A multi-window wall for the DSH Web UI: run and monitor N conversations side-by-side in one screen, with auto-discovery, per-window controls, and an authenticated LAN gateway for phone/tablet access.
+- [DDNdles/dsh-followups](https://github.com/DDNdles/dsh-followups) - Contextual follow-up prompt suggestions rendered below completed assistant replies.
+- [DDNdles/dsh-side-question](https://github.com/DDNdles/dsh-side-question) - Selection-driven right-sidebar side-question drawer that answers quick questions with bounded local context.
+- [DDNdles/dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - Native right-sidebar chat viewer for opening any conversation or subagent alongside the main thread.
+- [DDNdles/dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) - Native-styled day-grouped turn navigator rail for jumping quickly through long conversations.
+- [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) - Local-first token usage, live upstream pricing, and TPS/TTFT latency analytics sidebar.
 - [dgadelha1/dsh-explorer-plugin](https://github.com/dgadelha1/dsh-explorer-plugin) - Workspace file tree + Monaco editor: multiple tabs, undo/redo, live file watching (SSE), real VS Code TextMate syntax highlighting (28 languages) and Dark+/Light+ themes, embedded directly in the DSH web GUI.
 - [dingyi222666/dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) - A "focus chat" minimal view that shows only final outputs.
 - [dsh-blue/blue](https://github.com/dsh-blue/blue) - An interactive full-screen terminal UI for DeepSeek Harness: streaming Markdown transcripts, tool-call cards, an approval panel, session management, and hot theme switching — every component is a hot-pluggable plugin tree.
@@ -182,6 +187,10 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [chenproton/dsh-history](https://github.com/chenproton/dsh-history) - Browse every message you sent in the current session: full-history listing with newest-first sort, text filter, one-click copy, and click-to-jump that auto-loads earlier history when the target is not yet loaded.
 - [Chinesezjc/dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) - Cross-instance message and event handoff between DSH instances via an interconnect server.
 - [czm15053/dsh-peer-link](https://github.com/czm15053/dsh-peer-link) - Let dsh and Claude Code sessions message each other directly; comes with a clickable peer list card (sort/search/send/refresh).
+- [DDNdles/dsh-active-top](https://github.com/DDNdles/dsh-active-top) - Automatically floats running conversations and their projects to the top of the sidebar list.
+- [DDNdles/dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - Project-based conversation archive browser with full-text search and one-click restoration.
+- [DDNdles/dsh-session-import](https://github.com/DDNdles/dsh-session-import) - Multi-harness local session and project importer supporting Codex, Claude Code, Cursor, Antigravity, OpenCode, Kiro, Kimi Code, and more.
+- [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) - Selective session log export by turn range with custom titles plus native session import.
 - [edfrey0044/dsh-unarchive](https://github.com/edfrey0044/dsh-unarchive) - Restore archived sessions: a /unarchive command and an unarchive_session tool that remove sessions from the archive set so they reappear in the workspace at their original position (archiving never deletes data).
 - [extracurricular-ai/dsh-filesnap](https://github.com/extracurricular-ai/dsh-filesnap) - Rewind a conversation and its workspace together without touching Git; every rewind is a fork and /redo reverses it.
 - [flyingtimes/dsh-trajectory-reader](https://github.com/flyingtimes/dsh-trajectory-reader) - Trajectory interpretation tab: summarizes each user round — what was wanted and how the assistant fulfilled it (needs/thinking/execution/results) via a rules engine plus optional LLM narrative; files, commands and errors at a glance; user messages stay verbatim.
@@ -209,6 +218,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [dsh-context](https://github.com/bowenliang123/dsh-context) - Context insight panel: see what the model's context window is made of and how it evolves — composition vs. window size, per-request history, compression/injection events, and per-message token stats.
 - [Breeze136/dsh-kb-rag](https://github.com/Breeze136/dsh-kb-rag) - Local literature knowledge-base RAG: 10 tools (PDF/folder/Zotero ingest, hybrid BM25+vector+reranker search, cited QA with clickable DOI links, scope/strict modes, dedup/clear/stats, DOI fetch, background-job status), all-local bge embeddings + single-file SQLite, measured 242-doc/86s ingest and sub-second hot queries on 20k chunks.
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin) - Connects DSH agents to Busabase through MCP tools, approval-aware ChangeRequests, result cards, and a live record inspector.
+- [DDNdles/dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - Minimal context compaction with tool-output pruning, a model-callable compact_context tool, and task-switch compaction.
 - [flymysql/dsh-memory](https://github.com/flymysql/dsh-memory) - Cross-session memory vault: remember / recall / forget tools, per-turn prompt injection, and a settings-page entry browser.
 - [freehul/sgme](https://github.com/freehul/sgme) - ShiGuang Memory Engine (SGME) bridge: multi-agent shared long-term memory via HTTP — L0/L1/L1.5/L2 distillation, scenario-based injection, unified search, and proactive care signals (memory_search / wiki_search / signal_pull / signal_claim / signal_ack), installable as `dsh-sgme`.
 - [futongxu9-maker/dsh-shared-memory](https://github.com/futongxu9-maker/dsh-shared-memory) - Cross-conversation shared memory: MEMORY.md + USER.md injected into every session's system prompt, with a memory tool and a GUI panel (Hermes-style).
@@ -261,6 +271,11 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [dsh-learn-everything](https://github.com/cendaifeng/dsh-learn-everything) - Feynman learning-mode loop rendered as rich HTML lesson cards.
 - [dsh-harness-mcp-server](https://github.com/chushixixin/dsh-harness-mcp-server) - MCP server that lets any MCP client drive the Harness agent.
 - [dsh-report-studio](https://github.com/ciceroyang/dsh-report-studio) - Turn a DSH session into daily/weekly/handoff/article reports with verifiable receipts.
+- [DDNdles/Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) - All-in-one plugin suite combining 21 dsh-* plugins with Cordis sub-fiber fault isolation, per-module hot toggles, unified GitHub feedback modal, and in-Plugins-page auto-updates.
+- [DDNdles/dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) - Visual region selection and inline change-request annotations directly on Office and PDF document previews.
+- [DDNdles/dsh-output-style](https://github.com/DDNdles/dsh-output-style) - Six output styles (Default, Concise, Explanatory, Learning, Proactive, and Suggest) injected into the system prompt with structured callout blocks.
+- [DDNdles/dsh-study](https://github.com/DDNdles/dsh-study) - Dual-channel question-bank practice, mistake-review workspace, and zero-LLM exam paper PDF/PPTX generator.
+- [DDNdles/dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - On-demand deferred tool search and lazy JSON schema loading to reduce prompt overhead across large toolsets.
 - [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) - Give DeepSeek Harness a real office environment. Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.
 - [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) - The plugin market inside DSH: a Settings page to browse and search the full community catalog by category, with confirmed one-click installs and an installed-plugins view.
 - [EvilIrving/dsh-context-proxy](https://github.com/EvilIrving/dsh-context-proxy) - Thin on-demand context retrieval: context_query / context_slice / context_grep tools that read already-persisted history back with replay-safe citations.
@@ -383,6 +398,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 
 ### Skills
 - [creght-dev/skills](https://github.com/creght-dev/skills) - Skills for building websites on the Creght platform: CLI pull/push sync, page and component conventions, CMS, forms, auth, SEO, publishing and version rollback.
+- [DDNdles/dsh-skill-manager](https://github.com/DDNdles/dsh-skill-manager) - Skills and MCP server manager with per-workspace toggles, community discovery, and live connectivity probing.
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) - Complete reverse-skill pack (85 SKILL.md files) as a DeepSeek Harness plugin: a skill router for reverse engineering, authorized penetration testing, and security research.
 - [gongyijie85/dsh-ponytail](https://github.com/gongyijie85/dsh-ponytail) - Ponytail, lazy senior dev mode, for DSH: 6 skills (ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review) adapted from DietrichGebert/ponytail (MIT).
 - [gongyijie85/mattpocock-skills-dsh](https://github.com/gongyijie85/mattpocock-skills-dsh) - Matt Pocock's full promoted skill set (25 SKILL.md files: grilling, writing-for-agents, wait-what, TDD, code-review, wayfinder, ask-matt router and more) as a DeepSeek Harness plugin, adapted from mattpocock/skills (MIT).
@@ -403,6 +419,9 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [btspoony/dsh-advisor](https://github.com/btspoony/dsh-advisor) - Pair a second model that passively reviews each turn and injects notes.
 - [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) - Skill-driven harness/loop engineering workflow agent plugin.
 - [chenzhi-clude/dsh-hooks-pack](https://github.com/chenzhi-clude/dsh-hooks-pack) - One-click Claude Code & Codex hooks: auto-discovers your existing ~/.claude / ~/.codex hook config and runs it on the official bridge plugins, with an explicit sandbox-policy shim so hook commands never die silently.
+- [DDNdles/dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - Interactive /grill-me design-interview workflow with structured multi-choice questions to align requirements before coding.
+- [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - Dual-model planner and executor orchestration with read-only planning, same-turn hand-offs, and bounded replanning from a native composer control.
+- [DDNdles/dsh-workflow](https://github.com/DDNdles/dsh-workflow) - Typed, durable multi-agent dynamic workflows backed by SQLite with dependency graphs, approval checkpoints, and resumable runs.
 - [EvilIrving/dsh-proof](https://github.com/EvilIrving/dsh-proof) - Independent read-only acceptance layer: spawns a read-only verifier before each top-level turn closes and steers non-pass gaps back into the agent.
 - [fakechris/dsh-track](https://github.com/fakechris/dsh-track) - Embedded task management engine: decision-point protocol, idea capture wall, Linear-style issue store.
 - [fuhefei/dsh-sentinel](https://github.com/fuhefei/dsh-sentinel) - Condition-driven wakeup: durable file/command/http/process/webhook watches that wake the agent.
@@ -446,6 +465,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [bobleer/dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) - ACP bridge between BitFun and DSH.
 - [bunipai/dsh-balance-guard](https://github.com/bunipai/dsh-balance-guard) - Live balance pill that turns orange and raises title and system alerts when the balance runs low.
 - [cdxiaodong/dsh-island](https://github.com/cdxiaodong/dsh-island) - Bridge DSH agent sessions, tool calls, and approvals to the CodeIsland macOS notch panel over a Unix socket, with in-panel allow/deny.
+- [DDNdles/dsh-notify](https://github.com/DDNdles/dsh-notify) - Lightweight desktop notification alerts when agent turns finish or need user attention.
 - [dingyi222666/dsh-session-notification](https://github.com/dingyi222666/dsh-session-notification) - Notifications for four session states, with browser alerts and prompts.
 - [dsh-feishu-notify](https://github.com/dsh-external/dsh-feishu-notify) - Feishu notifications on session end / input needed.
 - [imetn/dsh-lark-bridge](https://github.com/imetn/dsh-lark-bridge) - Bidirectional Lark/Feishu controller for DeepSeek Harness with project and session routing, interactive cards, approvals, attachments, and task controls.
@@ -466,6 +486,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 ### Models & Providers
 - [AgentsDanceAI/dsh-plugin-cloud](https://github.com/AgentsDanceAI/deepseek-harness-cloud/tree/main/packages/dsh-plugin-cloud) - Connect to the DSH Cloud gateway (hosted or self-hosted): device-authorization login, and one command writes multi-provider models (DeepSeek / GPT / Claude / Gemini and 20 more) into the user config layer.
 - [btspoony/dsh-llm-fallbacks](https://github.com/btspoony/dsh-llm-fallbacks) - Role-based LLM retry & fallback strategies.
+- [DDNdles/dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Redesigned Models settings hub with automatic thinking and multimodal config detection plus 11 Magpie reverse-proxy adapters.
 - [dsh-vision](https://github.com/dsh-external/dsh-vision) - Vision bridge: view_image tool over any OpenAI-compatible VLM.
 - [dylan121322/llm-adaptive](https://github.com/dylan121322/llm-adaptive) - Adaptive model routing: per-request complexity classification with automatic provider routing.
 - [franksong2702/dsh-codex-connect](https://github.com/franksong2702/dsh-codex-connect) - Connect ChatGPT OAuth and OpenAI Codex models to DeepSeek Harness, with opt-in search and image tools.
@@ -492,6 +513,8 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [BrambleXu/dsh-revdiff](https://github.com/BrambleXu/dsh-revdiff) - Native interactive Git diff review for DeepSeek Harness with structured annotations sent back to the current Agent session.
 - [cdxiaodong/dsh-guardian](https://github.com/cdxiaodong/dsh-guardian) - Agent security guardrail: intercepts and audits every tool call, requiring human confirmation on sensitive operations.
 - [CH4ACKO3/dsh-harmony](https://github.com/CH4ACKO3/dsh-harmony) - Lets one DSH plugin modify another plugin's code at runtime, with Patch ordering, conflict checks, and hot reload.
+- [DDNdles/dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - Native General Settings editor for managing injected AGENTS.md and CLAUDE.md workspace instruction files.
+- [DDNdles/dsh-clean](https://github.com/DDNdles/dsh-clean) - Local storage usage analyzer and safe disk cleaner for DeepSeek Harness profiles, caches, and logs.
 - [DietCokewithSugar/dsh-user-experience](https://github.com/DietCokewithSugar/dsh-user-experience) - Finds potential UX issues in your project: automatically reviews React/TypeScript code, pinpoints each problem, and gives concrete suggestions.
 - [disyli/dsh-tool-call-stats](https://github.com/disyli/dsh-tool-call-stats) - Per-process tool-call statistics: a `tool_stats` tool reporting per-tool call counts, error counts, and average durations.
 - [dsh4vscode](https://github.com/DoggyHU/dsh4vscode) - VS Code chat windows backed by the DSH agent with model auto-routing.
