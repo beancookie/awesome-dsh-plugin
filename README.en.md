@@ -476,6 +476,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [PerryLink/dsh-autotier](https://github.com/PerryLink/dsh-autotier) - Automatic model-tier routing for DeepSeek Harness: one user instruction enters, one tier decision comes out — complex intent is planned on the strong tier and implemented on the cheap tier, with a deterministic guard and a TTL escalation fallback.
 - [suntianc/dsh-codex-auth](https://github.com/suntianc/dsh-codex-auth) - Reuses the Codex CLI ChatGPT login as an `openai-codex` LLM route and adds GPT Auth controls to DSH Web settings.
 - [tianxia--/dsh-llm-local-token](https://github.com/tianxia--/dsh-llm-local-token) - Reuses local Codex CLI and Claude Code OAuth credentials as OpenAI Codex and Anthropic model routes, with subscription usage shown in Web.
+- [pscly/dsh-sub2api](https://github.com/pscly/dsh-sub2api) - Sign in to a Sub2API gateway with an email and password: it creates its own API key, syncs the model catalogue, and keeps balance, usage and recharge in one panel. Carries measured context windows for 24 models and estimates a top-up at the pay centre's tiered discount.
 
 ### Development & Runtime
 - [030611/dsh-telemetry-redactor](https://github.com/030611/dsh-telemetry-redactor) - Redacts supported secret patterns from the `session-telemetry/record` export copy before configured telemetry backends receive it.
