@@ -1656,20 +1656,20 @@
  "https://github.com/maxmilian/dsh-grafana-query": {
   "stars": 2,
   "createdAt": "2026-08-26",
-  "etag": "W/\"b9d48089e845558ad86f5c9e03e308305d675ca9ca97f124c915ef6ff7c6abef\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"bcb916a329032cd67ecf6fdf1ad96fb153fcaff02449c6c13b5eec295a9d1772\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/maxmilian/dsh-odoo": {
   "stars": 2,
   "createdAt": "2026-08-26",
-  "etag": "W/\"83943284b0943c3689739cbf697967ddf05d807da5a426d53758161ad59d63a7\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"7f9d83be8cd7e042883c391301cba6ea3a6e3cbaed3d18e44de2e20b7fe2d1cd\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/maxmilian/dsh-sentry": {
   "stars": 2,
   "createdAt": "2026-08-26",
-  "etag": "W/\"a23c800b03cc511a51049aed0339a4ebdf2137882235f78f5b810d4ec0c7ae1a\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"1ae2e58c6a774443365054def603809eb669d2ded1e08a1524fd98e825642ca0\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/maxmilian/dsh-sonarqube": {
   "stars": 2,
@@ -1792,10 +1792,10 @@
   "checkedAt": "2026-12-21"
  },
  "https://github.com/Noob-stupid/dsh-plugin-hub": {
-  "stars": 138,
+  "stars": 139,
   "createdAt": "2026-08-14",
-  "etag": "W/\"458eb0fbf09f0a6dda449afc7f9635a98c96ec7e2b8190681aeaccd9a41e138d\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"2c187395fa5e8050de86a9b95270b70abaa9f6be52457c867fd0f267fd2f3f15\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/nousag/dsh-writing-desk": {
   "stars": 1,
@@ -2420,10 +2420,10 @@
   "checkedAt": "2026-12-21"
  },
  "https://github.com/Renzic-Stone/DSH-EasyRewrite": {
-  "stars": 142,
+  "stars": 144,
   "createdAt": "2026-08-18",
-  "etag": "W/\"20aa66fe132314b5c5d88fbfefad24c16ca1bd5d92a6e80700aee4cb066cdb25\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"83683179ebecce3fcca5ebbe3f87acf9d8705688d7a3cd43cc490591a1b79a93\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/RevolutionLA/dsh-dream-skin": {
   "stars": 299,
@@ -2458,8 +2458,8 @@
  "https://github.com/sandbaseai/dsh-plugin-store": {
   "stars": 3,
   "createdAt": "2026-08-17",
-  "etag": "W/\"9d055a16847c0ade4e12cf5a82002ef2f94eb9f04643c914ee39e1aa2ff0a21f\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"4a00fbde9bafe4859ab1abe619900e7f14d4419bfc79debb38c91e5f75250a7e\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/sandbaseai/sandbase-skills": {
   "stars": 214,
@@ -3040,8 +3040,8 @@
  "https://github.com/YEYEYEYESHIFU/dsh-result-only-view": {
   "stars": 4,
   "createdAt": "2026-08-15",
-  "etag": "W/\"771fc1638a8d6099634ceb59761a4b9b89abe132be5e9c2c6c787ccf0f4e6660\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"aea06aa74a27f8f0b02dd59a5ed53513ee4eb4f1c9fc3baf0f7e4b5c9215ca95\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/YEYEYEYESHIFU/dsh-session-hotkeys": {
   "stars": 3,
@@ -3064,8 +3064,8 @@
  "https://github.com/yindf/taskfold": {
   "stars": 12,
   "createdAt": "2026-09-02",
-  "etag": "W/\"3e6d43d0b617ec247f02b9d44f00b265516353cc9baa1ff7fdcc94605ae07473\"",
-  "checkedAt": "2026-12-17"
+  "etag": "W/\"42837924717237f6de2420968a2a476003e1a3c9cdb6701443bb8471b8fb0906\"",
+  "checkedAt": "2026-12-24"
  },
  "https://github.com/ylwl1997/noatmark-dsh-plugin": {
   "stars": 1,
