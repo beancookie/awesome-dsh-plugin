@@ -438,6 +438,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [whateverboy2333/dsh-flat-teams](https://github.com/whateverboy2333/dsh-flat-teams) — 无队长扁平 Agent 团队：跨窗口结构化任务派发（状态机 + 事件流 + 离线唤醒）、记录员进展服务与 Web 两级看板。
 
 ### 🔔 通知与集成
+- [0x5446/rowel](https://github.com/0x5446/rowel/tree/main/dsh-plugin) — 在 macOS 或 Linux 的 dsh 中运行 Bridle（`@rowel/bridle-plugin`），供全栈 MIT 开源的 Rowel 原生 iPhone 客户端连接：无内容 APNs 锁屏审批推送、Noise IK 端到端加密（同 Wi-Fi 局域网直连，提供全球与北京中继且支持自建）、流式回复/思考/工具卡片/排队插队与拍照直传。
 - [Abel-86/task-chime](https://github.com/Abel-86/task-chime) — 审批/权限请求与任务完成提示音，可在 GUI 设置中自定义声音、音量与冷却时间。
 - [Andyqwe44/dsh-notify-win](https://github.com/Andyqwe44/dsh-notify-win) — 原生 Windows toast + 任务栏闪烁，任务完成/审批/提问时触发，支持 Win10/11，npm 安装 `dsh plugin --profile web add dsh-notify-win`。
 - [BiBoyang/dsh-im-bridge](https://github.com/BiBoyang/dsh-im-bridge) — 微信（iLink）双向桥：turn 完成/批准请求推送、聊天内批准与消息注入、持久去重与长回复收敛分段；通道层为多 IM 预留。
