@@ -346,7 +346,7 @@
     "en": "An interactive full-screen terminal UI for DeepSeek Harness: streaming Markdown transcripts, tool-call cards, an approval panel, session management, and hot theme switching — every component is a hot-pluggable plugin tree."
    },
    "npm": null,
-   "stars": 20,
+   "stars": 21,
    "createdAt": "2026-08-18",
    "install": "dsh plugin --profile web add github:dsh-blue/blue",
    "added": "2026-08-24"
@@ -4081,7 +4081,7 @@
     "en": "Industry and company research domain pack for DeepSeek Harness: chain maps, public-source tracking, company cards, and auditable reports — every number traces to a source, every gap is declared."
    },
    "npm": "dsh-industry-research",
-   "stars": 231,
+   "stars": 232,
    "createdAt": "2026-08-19",
    "install": "dsh plugin --profile web add dsh-industry-research",
    "added": "2026-09-13"
@@ -4426,7 +4426,7 @@
     "en": "Full DSH configuration backup, restore, export, import, migrate and sync: settings, providers, plugins, MCP servers, skills, agent presets and workspaces in one ZIP, with encrypted backups, Git/WebDAV sync and a configuration marketplace."
    },
    "npm": "dsh-config-manager",
-   "stars": 453,
+   "stars": 466,
    "createdAt": "2026-08-14",
    "install": "dsh plugin --profile web add dsh-config-manager",
    "added": "2026-08-23"
@@ -6826,7 +6826,7 @@
     "en": "Read-only MCP server exposing the dsh-plugin-certification registry: certification grades, snapshot dates, and five-dimension evidence for DeepSeek Harness plugins, over stdio with zero runtime dependencies."
    },
    "npm": "@perrylink/dsh-cert-mcp",
-   "stars": 3,
+   "stars": 4,
    "createdAt": "2026-09-03",
    "install": "dsh plugin --profile web add @perrylink/dsh-cert-mcp",
    "added": "2026-09-13"

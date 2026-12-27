@@ -537,7 +537,7 @@
  },
  "https://github.com/futongxu9-maker/dsh-shared-memory": {
   "npm": null,
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-27"
  },
  "https://github.com/Ghost011118/dsh-balance-meter": {
   "npm": null,
@@ -2125,7 +2125,7 @@
  },
  "https://github.com/zhu1090093659/dsh-web-ui": {
   "npm": null,
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-27"
  },
  "https://github.com/zilliztech/dsh-milvus": {
   "npm": "@zilliz/dsh-milvus",
