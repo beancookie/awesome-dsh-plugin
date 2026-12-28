@@ -73,6 +73,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [bill9109/dsh-101](https://github.com/bill9109/dsh-101) - Document reading mode for DSH.
 - [bill9109/dsh-drag-and-drop](https://github.com/bill9109/dsh-drag-and-drop) - Cross-platform file drag-and-drop with raw path insertion, no file copying.
 - [bobcat848/dsh-calculator](https://github.com/bobcat848/dsh-calculator) - DeepSeek API spend (current session and all sessions) and account balance in the aside panel, with official pricing and peak/off-peak support.
+- [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) - Aurora TPS/cost/cache/context telemetry HUD with Visor Settings, ZCode-style saved workflows (`/workflow` hub, run cards, SSE timeline drawer), two-pane model picker with effort slider, GLM Coding Plan quota rings, subagent status capsules, and colored permission modes.
 - [dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing) - RMB/USD token billing with official-policy pricing and a per-message cost ledger.
 - [bunipai/dsh-fare-meter](https://github.com/bunipai/dsh-fare-meter) - Taxi-meter style real-time cost: ticks every second while generating, resets when idle, with official peak/valley pricing built in.
 - [dsh-web-review](https://github.com/CanglongCl/dsh-web-review) - Isolated web page previews with element annotations that guide source edits.
