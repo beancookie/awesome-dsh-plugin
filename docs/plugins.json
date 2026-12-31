@@ -1996,7 +1996,7 @@
     "en": "In-bubble inline edit and recall for user messages in DSH Web: lazy commit, seamless replacement, a version pager, draft auto-backup, and trilingual i18n."
    },
    "npm": "dsh-easyrewrite",
-   "stars": 144,
+   "stars": 146,
    "createdAt": "2026-08-18",
    "install": "dsh plugin --profile web add dsh-easyrewrite",
    "added": "2026-08-20"
