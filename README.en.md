@@ -288,6 +288,7 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 - [context-pruner](https://github.com/JohnXu22786/context-pruner) - Session context triage: prunes stale, repeated, failed and oversized context to save token budget.
 - [docs-retriever](https://github.com/JohnXu22786/docs-retriever) - doctrove: versioned library documentation retrieval MCP server, zero runtime dependencies.
 - [github-mcp](https://github.com/JohnXu22786/github-mcp) - repogate: GitHub developer workbench MCP server — repos, issues, PRs, code review, search, zero runtime dependencies.
+- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Create styled motion videos in DeepSeek Harness from one prompt with 117+ free styles ([lovideo.ai](https://lovideo.ai)), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline TTS/music, and MP4/Jianying export.
 - [safety-net](https://github.com/JohnXu22786/safety-net) - Destructive-command interception gate: parses and requires human approval for rm -rf / git reset --hard / push --force before execution (dsh plugin + standalone CLI).
 - [secret-guard](https://github.com/JohnXu22786/secret-guard) - Blocks agents from reading/writing sensitive files, masks leaked secrets in tool results, with an audit journal and safe sg_* inspection tools.
 - [snippet-expander](https://github.com/JohnXu22786/snippet-expander) - Steno: inline #tag shorthand expansion before send — multi-library, aliases, {{variables}}, recursion guards.
