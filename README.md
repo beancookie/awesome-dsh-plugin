@@ -247,7 +247,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 
 ### 🛠️ 工具与能力
 - [1na-ko/dsh-hdc-bridge](https://github.com/1na-ko/dsh-hdc-bridge) — 鸿蒙设备桥：hdc 截图/装包/日志/崩溃/UI 自动化闭环（配 read_image 看图），官方优先版本化 API 知识层（SDK .d.ts + 离线随包文档），以及 DevEco CLI 构建/签名/lint 通道。
-- [C-Interst/dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — 给 DSH 的仿真进度看板与 AI 参谋（Fluent / COMSOL / OpenFOAM）：阶段门禁/预检、求解器活动、决策台；子代理按 L0–L5 自动研判并引用文件/手册出处，输出态势图、思维导图与研究路线图。
+- [C-Interst/dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — 面向 Fluent / COMSOL / OpenFOAM 仿真工作区的 DSH 进度看板与只读 AI 审查助手。展示门禁结果与求解器进度，对照工作区文件和手册核查复现结论（自动核验 [文件:行] 引用是否存在、行号是否越界），并跟踪已采纳建议在后续运行中是否兑现。
 - [dsh-verify](https://github.com/263311487-ux/dsh-verify) — 独立浏览器验收测试：JSON 清单驱动真实 Chromium，断言计算样式与像素差异，输出 HTML 报告 + 0/1 退出码；提供 npm CLI、GitHub Action 与 MCP Server。
 - [acefun29/dsh-file-mount](https://github.com/acefun29/dsh-file-mount) — 文件增量挂载与重复读取去重：已挂载行范围不重复进上下文。
 - [AlloyPlane/dsh-eye-vision](https://github.com/AlloyPlane/dsh-eye-vision) — 纯文本模型识图桥接：通过任意 OpenAI 兼容多模态 API 提供 image_understand 工具（识图/OCR/UI 分析），支持允许目录白名单。
